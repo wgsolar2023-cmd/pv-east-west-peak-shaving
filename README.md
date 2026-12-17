@@ -14,7 +14,7 @@ python3 tests/test_model.py
 
 ## Check
 
-This is a clean implementation written on 17 December 2026 from the method in the paper, because the original scripts were not archived. Its tables match supplementary Tables S1 and S2 (40 and 45 kW limits) and the same-tilt control of the paper, including the bootstrap intervals. The alternative transposition model of Table S6 and the 50 kW grid are not included.
+This is a clean implementation written on 17 December 2026 from the method in the paper, because the original scripts were not at hand when this repository was made. Its tables match supplementary Tables S1 and S2 (40 and 45 kW limits) and the same-tilt control of the paper, including the bootstrap intervals. The alternative transposition model of Table S6 and the 50 kW grid are not included.
 
 ## Contents
 
@@ -26,6 +26,8 @@ This is a clean implementation written on 17 December 2026 from the method in th
 ## Data
 
 PVGIS 5.2, PVGIS-ERA5 (c) European Union, reused with attribution. The office load is synthetic.
+
+Archive of the paper: https://doi.org/10.5281/zenodo.25193955
 
 ## Licence and AI use
 
